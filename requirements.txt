@@ -1,0 +1,54 @@
+# 量化多因子策略项目依赖
+# 版本号基于项目实际使用情况设定
+
+# 核心数据处理
+pandas>=2.0.0
+numpy>=1.22.0
+scipy>=1.8.0
+
+# 机器学习与统计
+scikit-learn>=1.0.0
+statsmodels>=0.13.0
+
+# 数据可视化
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# 金融数据接口
+baostock>=0.8.0
+
+# 数据存储格式
+pyarrow>=7.0.0
+
+# 日志与配置
+loguru>=0.6.0
+
+# 开发工具
+jupyter>=1.0.0
+ipython>=8.0.0
+
+# 代码质量
+black>=22.0.0
+flake8>=4.0.0
+mypy>=0.910
+
+# 测试框架
+pytest>=6.0.0
+pytest-cov>=3.0.0
+
+# 性能优化
+numba>=0.55.0
+
+# 可选：Wind数据接口（如有权限）
+# WindPy>=2.0.0
+
+# 可选：iFinD数据接口（如有权限）
+# iFinDPy>=1.0.0
+
+# 项目特定版本要求
+# 确保与现有代码兼容的版本
+pandas==2.3.3
+numpy==2.3.4
+scikit-learn==1.3.0
+statsmodels==0.14.6
+matplotlib==3.7.0
